@@ -21,7 +21,7 @@
     <PackageReference Include="VCDiff" Version="4.0.1">
      <NoWarn>NU1701</NoWarn>
     </PackageReference>
-    <PackageReference Include="YamlDotNet" Version="16.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>

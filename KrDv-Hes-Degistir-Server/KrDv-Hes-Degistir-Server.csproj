@@ -82,7 +82,7 @@
     <PackageReference Include="SteamKit2" Version="2.5.0" />
     <PackageReference Include="Svg.Skia" Version="2.0.0" />
     <PackageReference Include="System.Drawing.Common" Version="8.0.8" />
-    <PackageReference Include="YamlDotNet" Version="16.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\KrDv-Hes-Degistir-Globals\KrDv-Hes-Degistir-Globals.csproj" />
